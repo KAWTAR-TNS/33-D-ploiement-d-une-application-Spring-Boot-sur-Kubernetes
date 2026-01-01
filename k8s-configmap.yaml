@@ -1,0 +1,11 @@
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cloud-platform-config
+  namespace: cloud-platform
+  labels:
+    app: cloud-microservice
+    author: KAWTAR
+data:
+  app.message: "Bienvenue depuis Kubernetes ConfigMap - Cloud Platform par Hamza"
